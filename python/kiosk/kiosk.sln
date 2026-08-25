@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37411.7 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "kiosk", "kiosk\kiosk.pyproj", "{D8B9ED8A-0FCB-4CCC-8D43-67C4C9196010}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D8B9ED8A-0FCB-4CCC-8D43-67C4C9196010}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8B9ED8A-0FCB-4CCC-8D43-67C4C9196010}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3C5FE9D8-B04E-4B8E-9045-4992D8E72FFD}
+	EndGlobalSection
+EndGlobal
